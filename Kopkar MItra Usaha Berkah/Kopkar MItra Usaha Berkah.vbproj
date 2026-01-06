@@ -1,0 +1,344 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{FB233592-B9CD-4C41-A3EB-0E81D3D8A83F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>Kopkar_MItra_Usaha_Berkah.My.MyApplication</StartupObject>
+    <RootNamespace>Kopkar_MItra_Usaha_Berkah</RootNamespace>
+    <AssemblyName>Kopkar MItra Usaha Berkah</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Kopkar MItra Usaha Berkah.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Kopkar MItra Usaha Berkah.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="FlashControlV71, Version=1.0.3187.32366, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AboutBox1.Designer.vb">
+      <DependentUpon>AboutBox1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AboutBox1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="bukumanual.Designer.vb">
+      <DependentUpon>bukumanual.vb</DependentUpon>
+    </Compile>
+    <Compile Include="bukumanual.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLaporanPenjualan.Designer.vb">
+      <DependentUpon>FormLaporanPenjualan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormLaporanPenjualan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLaporanTopup.Designer.vb">
+      <DependentUpon>FormLaporanTopup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormLaporanTopup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTopUp.Designer.vb">
+      <DependentUpon>FormTopUp.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormTopUp.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LaporanDataEmoney.Designer.vb">
+      <DependentUpon>LaporanDataEmoney.vb</DependentUpon>
+    </Compile>
+    <Compile Include="LaporanDataEmoney.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LaporanDataKasir.Designer.vb">
+      <DependentUpon>LaporanDataKasir.vb</DependentUpon>
+    </Compile>
+    <Compile Include="LaporanDataKasir.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LaporanDataBarang.Designer.vb">
+      <DependentUpon>LaporanDataBarang.vb</DependentUpon>
+    </Compile>
+    <Compile Include="LaporanDataBarang.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDataBarang.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDataBarang.Designer.vb">
+      <DependentUpon>FormDataBarang.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDataKasir.Designer.vb">
+      <DependentUpon>FormDataKasir.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormDataKasir.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDataPelanggan.Designer.vb">
+      <DependentUpon>FormDataPelanggan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormDataPelanggan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDataEmoney.Designer.vb">
+      <DependentUpon>FormDataEmoney.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormDataEmoney.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPenjualan.Designer.vb">
+      <DependentUpon>FormPenjualan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormPenjualan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDataUser.Designer.vb">
+      <DependentUpon>FormDataUser.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormDataUser.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLogin.Designer.vb">
+      <DependentUpon>FormLogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Koneksi.vb" />
+    <Compile Include="LaporanDataPelanggan.Designer.vb">
+      <DependentUpon>LaporanDataPelanggan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="LaporanDataPelanggan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LaporanPenjualanperpelanggan.Designer.vb">
+      <DependentUpon>LaporanPenjualanperpelanggan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="LaporanPenjualanperpelanggan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LaporanPenjulan.Designer.vb">
+      <DependentUpon>LaporanPenjulan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="LaporanPenjulan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LaporanTopUp.Designer.vb">
+      <DependentUpon>LaporanTopUp.vb</DependentUpon>
+    </Compile>
+    <Compile Include="LaporanTopUp.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LaporanTopUppelanggan.Designer.vb">
+      <DependentUpon>LaporanTopUppelanggan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="LaporanTopUppelanggan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MenuUtama.Designer.vb">
+      <DependentUpon>MenuUtama.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MenuUtama.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="nota.Designer.vb">
+      <DependentUpon>nota.vb</DependentUpon>
+    </Compile>
+    <Compile Include="nota.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Program.vb" />
+    <Compile Include="topupnota.Designer.vb">
+      <DependentUpon>topupnota.vb</DependentUpon>
+    </Compile>
+    <Compile Include="topupnota.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="AboutBox1.resx">
+      <DependentUpon>AboutBox1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="bukumanual.resx">
+      <DependentUpon>bukumanual.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLaporanPenjualan.resx">
+      <DependentUpon>FormLaporanPenjualan.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLaporanTopup.resx">
+      <DependentUpon>FormLaporanTopup.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTopUp.resx">
+      <DependentUpon>FormTopUp.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LaporanDataEmoney.resx">
+      <DependentUpon>LaporanDataEmoney.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LaporanDataKasir.resx">
+      <DependentUpon>LaporanDataKasir.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LaporanDataBarang.resx">
+      <DependentUpon>LaporanDataBarang.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDataBarang.resx">
+      <DependentUpon>FormDataBarang.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDataKasir.resx">
+      <DependentUpon>FormDataKasir.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDataPelanggan.resx">
+      <DependentUpon>FormDataPelanggan.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDataEmoney.resx">
+      <DependentUpon>FormDataEmoney.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPenjualan.resx">
+      <DependentUpon>FormPenjualan.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDataUser.resx">
+      <DependentUpon>FormDataUser.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLogin.resx">
+      <DependentUpon>FormLogin.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LaporanDataPelanggan.resx">
+      <DependentUpon>LaporanDataPelanggan.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LaporanPenjualanperpelanggan.resx">
+      <DependentUpon>LaporanPenjualanperpelanggan.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LaporanPenjulan.resx">
+      <DependentUpon>LaporanPenjulan.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LaporanTopUp.resx">
+      <DependentUpon>LaporanTopUp.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LaporanTopUppelanggan.resx">
+      <DependentUpon>LaporanTopUppelanggan.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MenuUtama.resx">
+      <DependentUpon>MenuUtama.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="nota.resx">
+      <DependentUpon>nota.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="topupnota.resx">
+      <DependentUpon>topupnota.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Gambar\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

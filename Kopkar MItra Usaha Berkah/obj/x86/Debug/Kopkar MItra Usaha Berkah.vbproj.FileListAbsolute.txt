@@ -1,0 +1,66 @@
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\bin\Debug\Kopkar MItra Usaha Berkah.exe
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\bin\Debug\Kopkar MItra Usaha Berkah.pdb
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\bin\Debug\Kopkar MItra Usaha Berkah.xml
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormLogin.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.MenuUtama.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.Resources.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar MItra Usaha Berkah.vbproj.GenerateResource.Cache
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar MItra Usaha Berkah.exe
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar MItra Usaha Berkah.xml
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar MItra Usaha Berkah.pdb
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.AboutBox1.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormDataBarang.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormDataKasir.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormDataPelanggan.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormDataEmoney.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormPenjualan.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormDataUser.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar MItra Usaha Berkah.vbprojResolveAssemblyReference.cache
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.LaporanDataBarang.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\bin\Debug\Kopkar MItra Usaha Berkah.exe.config
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.LaporanDataKasir.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.LaporanDataPelanggan.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormTopUp.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.LaporanDataEmoney.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.LaporanTopUp.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormLaporanTopup.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.LaporanTopUppelanggan.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormLaporanPenjualan.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.LaporanPenjulan.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.LaporanPenjualanperpelanggan.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.nota.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.topupnota.resources
+D:\SKRIPSI\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.bukumanual.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\bin\Debug\Kopkar MItra Usaha Berkah.exe.config
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar MItra Usaha Berkah.exe
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar MItra Usaha Berkah.xml
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar MItra Usaha Berkah.pdb
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar MItra Usaha Berkah.vbprojResolveAssemblyReference.cache
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.AboutBox1.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.bukumanual.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormLaporanPenjualan.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormLaporanTopup.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormTopUp.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.LaporanDataEmoney.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.LaporanDataKasir.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.LaporanDataBarang.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormDataBarang.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormDataKasir.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormDataPelanggan.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormDataEmoney.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormPenjualan.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormDataUser.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.FormLogin.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.LaporanDataPelanggan.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.LaporanPenjualanperpelanggan.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.LaporanPenjulan.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.LaporanTopUp.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.LaporanTopUppelanggan.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.MenuUtama.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.Resources.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.nota.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar_MItra_Usaha_Berkah.topupnota.resources
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\obj\x86\Debug\Kopkar MItra Usaha Berkah.vbproj.GenerateResource.Cache
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\bin\Debug\Kopkar MItra Usaha Berkah.exe
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\bin\Debug\Kopkar MItra Usaha Berkah.pdb
+C:\Users\padama\Documents\Visual Studio 2012\Projects\Kopkar MItra Usaha Berkah\Kopkar MItra Usaha Berkah\bin\Debug\Kopkar MItra Usaha Berkah.xml
